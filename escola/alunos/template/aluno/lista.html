@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Alunos cadastrados</h1>
+    {% for aluno in alunos %}
+        <p>{{ aluno.nome}} - {{ aluno.idade }} anos</p>
+    {% empty %}
+        <p>Nenhum aluno cadastrado.</p>
+    {% endfor %}
+
+</body>
+</html>
